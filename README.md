@@ -3,7 +3,7 @@
 <p align="center">
   <img src="supri.jpeg" width="350" height="300"  />
 </p>
-<h3 align="center">🚀 Full Stack Developer | 🤖 AI Enthusiast | 💡 Builder</h3>
+<h3 align="center">🚀 Full Stack Developer | 🤖 AI Enthusiast | 💡 Developer </h3>
 
 
 
@@ -19,10 +19,10 @@
 <img align="right" alt="coding" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ## 🧑‍💻 About Me
-- 🎓 BE (CSE) | CGPA: **8.8**  
+- 🎓 BE (CSE) | CGPA: **9.1**  
 - 💡 Passionate about **AI, ML & Full Stack Development**  
 - 🔥 Building scalable, real-world applications  
-- 🧠 Strong in **Python, React, MERN, Django**  
+- 🧠 Strong in **Python, React, Django**  
 - 🎯 Goal: Crack top product-based company  
 
 ---
